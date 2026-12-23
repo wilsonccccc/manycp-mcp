@@ -1,5 +1,7 @@
 # ManyCP MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dayyad-manycp-mcp-9d257f14/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dayyad-manycp-mcp-9d257f14)
+
 **Submit your MCP server to every MCP directory, from your agent.**
 
 ManyCP reads your GitHub repo, drafts one listing, publishes it to the official MCP Registry, opens the pull requests on the awesome lists, prepares the web forms for the rest, and keeps every listing in sync when you ship a new version. This is its remote MCP server, so you can do all of that from Claude Code, Cursor, VS Code or any MCP client:
